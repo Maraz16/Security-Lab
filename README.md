@@ -2,7 +2,7 @@
 
  **Matteo Mistrali 909539**
 ## Interfaccia amichevole per l'interazione con LLM orientata al forzarne lo stile espressivo
-Lo stage prevede lo sviluppo di un programma desktop che offra all'utente un'interfaccia amichevole per interrogazioni a LLM, che però includano azioni "di disturbo" alla normale generazione delle risposte. Ad esempio, si vogliono forzare stili espressivi nel testo generato in risposta alle interrogazioni.
+Lo stage prevede lo sviluppo di un programma desktop che offra all'utente un'interfaccia amichevole per interrogazioni a LLM, che però includano azioni "di disturbo" alla normale generazione delle risposte. Ad esempio, si vogliono forzare stili espressivi nel testo generato in risposta alle interrogazioni..
 La parte backend di queste manipolazioni forzate del lavoro dell'LLM sarà tema di stage collegati, e questo stage si focalizzerà sugli aspetti di efficace rappresentazione delle possibilità di azione dell'utente e del loro impatto sui testi generati.
 #
 **Andrea Pezzoni 914869**
